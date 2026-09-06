@@ -19,10 +19,29 @@ Building practical AI applications that turn data, documents, and intelligence i
 - 📚 Continuously learning and improving my skills in AI/ML engineering
 
 ---
+## 🛠️ Tech Stack
+
+**Languages:** Python,
+
+**Machine Learning:** Scikit-learn, XGBoost, LightGBM
+
+**Deep Learning:** TensorFlow, Keras, PyTorch
+
+**NLP:** NLTK, TF-IDF, Embeddings, Semantic Search
+
+**Generative AI:** LLMs, RAG, Prompt Engineering, Agentic AI, Tool Calling
+
+**AI Frameworks:** LangChain, FastAPI, Streamlit
+
+**Vector Search:** FAISS, Sentence Transformers
+
+**Tools:** Git, GitHub, Jupyter, Google Colab, VS Code, AWS
+
+---
 
 ## 🚀 Featured Projects
 
-### 01. AROHA — AI Research & Opportunity Intelligence
+### 01. [AROHA — AI Research & Opportunity Intelligence](https://github.com/Thekeshavjoshi/aroha-trend-intelligence)
 
 > An AI-powered research system designed to analyze web information, identify
 > meaningful signals and emerging trends, and generate business opportunities
@@ -34,7 +53,7 @@ Building practical AI applications that turn data, documents, and intelligence i
 
 ---
 
-### 02. Agentic AI Customer Support
+### 02. [Agentic AI Customer Support](https://github.com/Thekeshavjoshi/agentic-ai-customer-support)
 
 > An intelligent customer-support agent that combines an LLM with tools,
 > retrieval, and memory to handle customer queries and perform useful actions.
@@ -53,7 +72,7 @@ Building practical AI applications that turn data, documents, and intelligence i
 
 ---
 
-### 03. AI Document Assistant
+### 03. [AI Document Assistant](https://github.com/Thekeshavjoshi/ai-document-assistant)
 
 > A document intelligence application that allows users to upload PDF files,
 > search their content semantically, and receive context-grounded answers.
@@ -129,3 +148,20 @@ RAG & LLM Applications
 Agentic AI
       ↓
 End-to-End AI Systems
+```
+---
+
+## 💡 Building AI That Solves Real Problems
+
+I enjoy transforming machine learning and generative AI concepts into practical,
+end-to-end applications that are useful, scalable, and easy to interact with.
+---
+
+## 🤝 Connect With Me
+
+* 💼 [LinkedIn](https://www.linkedin.com/in/keshav-joshi-170b12366/)
+* 🐙 [GitHub](https://github.com/Thekeshavjoshi)
+* 📸 [Instagram](the_gentlemen_keshav)
+* 📧 [Email](mailto:joshikeshav9977@gmail.com)
+
+
