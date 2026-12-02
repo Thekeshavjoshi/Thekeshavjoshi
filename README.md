@@ -125,12 +125,35 @@ Building practical AI applications that turn data, documents, and intelligence i
 
 ---
 
+### 04. [SENTRA — Autonomous Incident Intelligence](https://github.com/Thekeshavjoshi/SENTRA)
+
+> An intelligent incident-response system designed to detect service failures, investigate incidents, identify root causes, and coordinate controlled recovery with human approval.
+
+**Key Capabilities**
+
+* 🚨 API failure and service degradation detection
+* 🔍 Evidence-based incident investigation and root-cause analysis
+* 🧠 LLM-based incident investigation (under development)
+* 🔄 LangGraph orchestration with human-in-the-loop approval (under development)
+* 🛡️ Simulated recovery actions with explicit approval
+* ✅ Post-recovery service health verification
+
+**Core Technologies**
+
+`Python` `FastAPI` `LangGraph` `LLMs` `Groq` `JWT` `Pytest` `Git` `GitHub`
+
+---
+
 ## 🔬 What I'm Currently Building
 
-🚀 **AROHA — AI Research & Opportunity Intelligence**
+🚀 **SENTRA — Autonomous Incident Intelligence**
 
-Working on improving AI-driven research, signal detection, trend intelligence,
-opportunity generation, and visual intelligence.
+Building an AI-assisted incident-response platform focused on API failure detection, incident investigation, root-cause analysis, human-approved recovery, and post-recovery verification.
+
+🔍 **AROHA — AI Research & Opportunity Intelligence**
+
+Developing an AI-powered research system that transforms web information into meaningful trends, business opportunities, and creative directions.
+
 
 ---
 
