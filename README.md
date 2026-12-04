@@ -180,7 +180,7 @@ I enjoy transforming machine learning and generative AI concepts into practical,
 end-to-end applications that are useful, scalable, and easy to interact with.
 ---
 
-## 🤝 Connect With Me
+## 🤝 Connect me
 
 * 💼 [LinkedIn](https://www.linkedin.com/in/keshav-joshi-170b12366/)
 * 🐙 [GitHub](https://github.com/Thekeshavjoshi)
